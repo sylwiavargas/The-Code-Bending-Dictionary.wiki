@@ -1,5 +1,3 @@
-# User stories
-
 As the Code Bending Dictionary is a community effort and a constant work-in-progress project, here are user stories for reference.
 
 —--
